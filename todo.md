@@ -87,3 +87,11 @@
 - [x] Only modify downloaded PDF output (skipTrendProjection=true path)
 - [x] Keep main code and other report sections unchanged
 - [x] Verify final PDF is single page and readable
+
+
+## Phase 13: Fix Feature Analysis Table to Show Real Data
+- [x] Modify downloaded PDF to use actual keywords from prediction data
+- [x] Display real weight percentages instead of hardcoded 80%
+- [x] Show correct status (Low/Medium/High) based on actual keyword weights
+- [x] Only change downloaded PDF output (skipTrendProjection=true path)
+- [x] Keep main code and all other sections unchanged

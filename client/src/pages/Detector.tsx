@@ -142,20 +142,13 @@ export default function Detector() {
       const riskSummary = generateRiskSummary(prediction);
       const recommendations = generateRecommendations(prediction);
 
-      // Convert keywords to string format if needed
-      const keywordsArray = Array.isArray(prediction.keywords)
-        ? prediction.keywords.map((k) => (typeof k === "string" ? k : k.word))
-        : [];
-
+      // Send full prediction data with keyword weights for accurate PDF
       const response = await fetch("/api/generate-report", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           message,
-          prediction: {
-            ...prediction,
-            keywords: keywordsArray,
-          },
+          prediction,
           riskSummary,
           recommendations,
         }),
