@@ -346,14 +346,19 @@ export function generateSpamDetectionPDF(
 
   addPageFooter(doc, currentPage, totalPages);
 
-  // PAGE 2: TREND & RECOMMENDATIONS
-  doc.addPage();
-  doc.setFillColor(COLORS.dark[0], COLORS.dark[1], COLORS.dark[2]);
-  doc.rect(0, 0, pageWidth, pageHeight, "F");
-  addPageHeader(doc, 2);
-
-  yPosition = contentStartY + 5;
-  currentPage = 2;
+  // PAGE 2: TREND & RECOMMENDATIONS (or continue on page 1 if skipTrendProjection)
+  if (!skipTrendProjection) {
+    doc.addPage();
+    doc.setFillColor(COLORS.dark[0], COLORS.dark[1], COLORS.dark[2]);
+    doc.rect(0, 0, pageWidth, pageHeight, "F");
+    addPageHeader(doc, 2);
+    yPosition = contentStartY + 5;
+    currentPage = 2;
+  } else {
+    // For single-page download, continue on same page with reduced spacing
+    yPosition += 8;
+    currentPage = 1;
+  }
 
   if (!skipTrendProjection) {
         // Trend Projection (simplified visualization)
@@ -457,7 +462,7 @@ export function generateSpamDetectionPDF(
   doc.setFontSize(8);
   doc.setFont("helvetica", "bold");
   doc.setTextColor(COLORS.dark[0], COLORS.dark[1], COLORS.dark[2]);
-  doc.text("⚠ Spam Detection Disclaimer:", margin + 3, yPosition + 4);
+  doc.text("Spam Detection Disclaimer:", margin + 3, yPosition + 4);
 
   doc.setFontSize(7);
   doc.setFont("helvetica", "normal");
