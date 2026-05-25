@@ -95,3 +95,10 @@
 - [x] Show correct status (Low/Medium/High) based on actual keyword weights
 - [x] Only change downloaded PDF output (skipTrendProjection=true path)
 - [x] Keep main code and all other sections unchanged
+
+
+## Phase 14: Remove Homepage Display Elements
+- [x] Remove "Get Started" button from homepage view only
+- [x] Remove "View Analytics" button from homepage view only
+- [x] Keep main code unchanged - only modify homepage display
+- [x] Verify buttons still exist in main codebase for other uses

@@ -244,7 +244,8 @@ export default function Home() {
             Start detecting spam instantly. No signup required for the demo.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          {/* Buttons removed from homepage display */}
+          {/* <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" onClick={() => window.location.href = '/detector'}>
               Get Started
               <ArrowRight className="w-4 h-4 ml-2" />
@@ -252,7 +253,7 @@ export default function Home() {
             <Button size="lg" variant="outline" onClick={() => window.location.href = '/dashboard'}>
               View Analytics
             </Button>
-          </div>
+          </div> */}
         </div>
       </section>
 
