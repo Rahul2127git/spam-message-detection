@@ -77,8 +77,8 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Demo Box */}
-          <Card className="border-2 border-primary/20 bg-card/50 backdrop-blur">
+          {/* Demo Box removed from homepage display */}
+          {/* <Card className="border-2 border-primary/20 bg-card/50 backdrop-blur">
             <CardContent className="p-8">
               <h2 className="text-2xl font-bold mb-6">Try It Now</h2>
 
@@ -129,7 +129,7 @@ export default function Home() {
                 )}
               </div>
             </CardContent>
-          </Card>
+          </Card> */}
         </div>
       </section>
 
